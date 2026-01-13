@@ -1,0 +1,23 @@
+C:\Users\moust\OneDrive\Documents\Visual Studio 2012\Projects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\obj\Debug\InventoryTrackerCSCI370.LoginForm.resources
+C:\Users\moust\OneDrive\Documents\Visual Studio 2012\Projects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\obj\Debug\InventoryTrackerCSCI370.MainForm.resources
+C:\Users\moust\OneDrive\Documents\Visual Studio 2012\Projects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\obj\Debug\InventoryTrackerCSCI370.ProductForm.resources
+C:\Users\moust\OneDrive\Documents\Visual Studio 2012\Projects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\obj\Debug\InventoryTrackerCSCI370.Properties.Resources.resources
+C:\Users\moust\OneDrive\Documents\Visual Studio 2012\Projects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\obj\Debug\InventoryTrackerCSCI370.SignupForm.resources
+C:\Users\moust\OneDrive\Documents\Visual Studio 2012\Projects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\obj\Debug\InventoryTrackerCSCI370.VerifyForm.resources
+C:\Users\moust\OneDrive\Documents\Visual Studio 2012\Projects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\obj\Debug\InventoryTrackerCSCI370.csproj.GenerateResource.Cache
+C:\Users\moust\OneDrive\Documents\Visual Studio 2012\Projects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\bin\Debug\InventoryTrackerCSCI370.exe.config
+C:\VSProjects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\bin\Debug\InventoryTrackerCSCI370.exe.config
+C:\VSProjects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\obj\Debug\InventoryTrackerCSCI370.LoginForm.resources
+C:\VSProjects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\obj\Debug\InventoryTrackerCSCI370.MainForm.resources
+C:\VSProjects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\obj\Debug\InventoryTrackerCSCI370.ProductForm.resources
+C:\VSProjects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\obj\Debug\InventoryTrackerCSCI370.Properties.Resources.resources
+C:\VSProjects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\obj\Debug\InventoryTrackerCSCI370.SignupForm.resources
+C:\VSProjects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\obj\Debug\InventoryTrackerCSCI370.VerifyForm.resources
+C:\VSProjects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\obj\Debug\InventoryTrackerCSCI370.csproj.GenerateResource.Cache
+C:\VSProjects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\bin\Debug\InventoryTrackerCSCI370.exe
+C:\VSProjects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\bin\Debug\InventoryTrackerCSCI370.pdb
+C:\VSProjects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\obj\Debug\InventoryTrackerCSCI370.SalesForm.resources
+C:\VSProjects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\obj\Debug\InventoryTrackerCSCI370.SupplierForm.resources
+C:\VSProjects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\obj\Debug\InventoryTrackerCSCI370.exe
+C:\VSProjects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\obj\Debug\InventoryTrackerCSCI370.pdb
+C:\VSProjects\InventoryTrackerCSCI370\InventoryTrackerCSCI370\obj\Debug\InventoryTrackerCSCI370.csprojResolveAssemblyReference.cache
