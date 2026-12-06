@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -48,6 +48,14 @@ namespace InventoryTrackerCSCI370
 
         private void btnRegister_Click(object sender, EventArgs e)
         {
+            string smtpEmail = Environment.GetEnvironmentVariable("INVENTORY_SMTP_EMAIL");
+            string smtpAppPassword = Environment.GetEnvironmentVariable("INVENTORY_SMTP_APP_PASSWORD");
+            if (string.IsNullOrWhiteSpace(smtpEmail) || string.IsNullOrWhiteSpace(smtpAppPassword))
+            {
+                MessageBox.Show("Configure INVENTORY_SMTP_EMAIL and INVENTORY_SMTP_APP_PASSWORD before registering an account.");
+                return;
+            }
+
             if (txtName.Text.Trim() == "")
             {
                 MessageBox.Show("Please enter your full name");
@@ -126,17 +134,14 @@ namespace InventoryTrackerCSCI370
             try
             {
                 MailMessage mail = new MailMessage();
-                mail.From = new MailAddress("mustafabzeih5@gmail.com");
+                mail.From = new MailAddress(smtpEmail);
                 mail.To.Add(txtEmail.Text);
                 mail.Subject = "Verification Code";
                 mail.Body = "Your verification code is: " + code;
 
                 SmtpClient smtp = new SmtpClient("smtp.gmail.com", 587);
                 smtp.UseDefaultCredentials = false;
-                smtp.Credentials = new NetworkCredential(
-                    "mustafabzeih5@gmail.com",
-                    "iozjgqtwyvxapzwu"
-                );
+                smtp.Credentials = new NetworkCredential(smtpEmail, smtpAppPassword);
                 smtp.EnableSsl = true;
                 smtp.Send(mail);
 

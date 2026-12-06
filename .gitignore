@@ -1,0 +1,19 @@
+# Visual Studio state and generated output
+.vs/
+[Bb]in/
+[Oo]bj/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.pdb
+*.exe
+*.dll
+
+# Local credentials, database files and private backups
+.env
+.env.*
+*.bak
+*.mdf
+*.ldf
+*.log
